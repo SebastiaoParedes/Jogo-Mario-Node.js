@@ -1,0 +1,3 @@
+- confonto
+  - sortear aleatoriamente se é ummm caso (-1 ponto) ou uma bomba (-2 pontos)
+  - quem vence o confronto ganha um turbo (+1 ponto aleatoriamente)
